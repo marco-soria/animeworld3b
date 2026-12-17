@@ -109,7 +109,7 @@ DATABASES = {
         "NAME": config('POSTGRES_DB'),
         "USER": config('POSTGRES_USER'),
         "PASSWORD": config('POSTGRES_PASSWORD'),
-        "HOST": config('POSTGRES_HOST'),
+        "HOST": config('POSTGRES_HOST', default='bewq1ewfcvuojbamz8tb-postgresql.services.clever-cloud.com'),
         "PORT": config('POSTGRES_PORT'),
     }
 }
